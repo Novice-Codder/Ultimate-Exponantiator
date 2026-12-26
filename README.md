@@ -1,4 +1,4 @@
-You can calculate simple exponent calculations with Ultimate Exponantiator alpha 1.0
+You can calculate typful exponent calculations with Ultimate Exponantiator
 
 This first verison includes:
 
@@ -6,4 +6,4 @@ This first verison includes:
  -Exponent calculation with negative force
  -Exponent calculation with decimal base
 
-This version devoloped with c++ in November 24 2026.
+ Program will be develop.
