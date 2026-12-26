@@ -1,9 +1,9 @@
-You can calculate typful exponent calculations with Ultimate Exponantiator
+You can calculate typeful exponent calculations with Ultimate Exponantiator
 
-This first verison includes:
+This first version includes:
 
  ---Simple exponent calculation
  ---Exponent calculation with negative force
  ---Exponent calculation with decimal base
 
- Program will be develop.
+The program is under development.
